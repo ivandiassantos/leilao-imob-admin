@@ -34,6 +34,7 @@
           },
           "configurations": {
             "production": {
+              "baseHref": "/portal-imoveis/",
               "budgets": [
                 {
                   "type": "initial",
